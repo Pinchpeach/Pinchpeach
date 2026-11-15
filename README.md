@@ -1,4 +1,4 @@
-<p align="center"><img src="profile-banner.png" alt="Pinchpeach — Astronomy · AI · Research · Data Analysis" width="100%"></p>
+<p align="center"><img src="file_00000000094082069c1d7d4e90ede224.png" alt="Pinchpeach — Astronomy · AI · Research · Data Analysis" width="100%"></p>
 
 # Hi, I'm CHOI
 
